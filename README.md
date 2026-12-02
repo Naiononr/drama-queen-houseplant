@@ -16,17 +16,18 @@ best line takes the $2 reward.
 
 ## The entry
 
-> Day 47: you watered the lawn, the car, and your own ego, but me — the one thing in this house that cannot walk to a tap — not a drop.
+> Day 47: you watered the lawn, the car, your ego — and the plastic plant. Me, the one thing that can't walk to a tap: not a drop.
 
 On-subject (a first-person complaint from an unwatered houseplant, the
 neglect named in the line: "Day 47", "not a drop"), dramatic through
-open accusation and wounded dignity (the owner waters the lawn, the
-car, even his own ego, while the plant is left to die), funny through
-absurd precision (Day 47, the itemised list of everything watered
-except the plant) and a deadpan turn at the end, one clear voice
-throughout, and a fresh angle — the plant as the one thing in the
-house that physically cannot walk to a tap — rather than a stock "I'm
-so thirsty" note. 133 characters.
+open accusation and outright betrayal (the owner waters the lawn, the
+car, his own ego, and even a plastic plant that needs no water at all,
+while the real plant is left to die), funny through absurd precision
+(Day 47, the itemised list) and a deadpan turn at the end, one clear voice
+throughout, and a fresh angle — the owner watering a fake plant while
+the real one dies, plus the plant as the one thing in the house that
+physically cannot walk to a tap — rather than a stock "I'm
+so thirsty" note. 128 characters.
 
 ## How it works
 

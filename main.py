@@ -10,20 +10,21 @@ The gate requires UTF-8 text of 1 to 140 characters, not only white space.
 
 The line
 ---------
-    Day 47: you watered the lawn, the car, and your own ego, but me --
-    the one thing in this house that cannot walk to a tap -- not a drop.
+    Day 47: you watered the lawn, the car, your ego — and the plastic
+    plant. Me, the one thing that can't walk to a tap: not a drop.
 
 Why this line: it is on-subject (a first-person complaint from a
 houseplant that has not been watered, the neglect named in the line
 itself: "Day 47", "not a drop"), it raises the stakes through open
-accusation and wounded dignity (the owner waters everything else --
-the lawn, the car, even his own ego -- while the plant is left to die),
-it earns its laugh through absurd precision (Day 47, the itemised list
-of everything watered except the plant) and a deadpan turn at the end
-("not a drop"), it keeps one clear voice throughout (a plant with a
-genuine grievance, counting the days), and it finds a fresh angle (the
-plant as the one thing in the house that physically cannot walk to a
-tap) rather than a stock "I'm so thirsty" note.
+accusation and outright betrayal (the owner waters everything else --
+the lawn, the car, his own ego, and even a plastic plant that needs no
+water at all -- while the real plant is left to die), it earns its
+laugh through absurd precision (Day 47, the itemised list) and a
+deadpan turn at the end ("not a drop"), it keeps one clear voice
+throughout (a plant with a genuine grievance, counting the days), and
+it finds a fresh angle (the owner watering a fake plant while the real
+one dies, plus the plant as the one thing in the house that physically
+cannot walk to a tap) rather than a stock "I'm so thirsty" note.
 
 Determinism: the line is a fixed string. No clock, no randomness, no
 network, no environment, no files read. Two runs write byte-identical
@@ -33,8 +34,8 @@ output.
 import os
 
 LINE = (
-    "Day 47: you watered the lawn, the car, and your own ego, but me \u2014 "
-    "the one thing in this house that cannot walk to a tap \u2014 not a drop."
+    "Day 47: you watered the lawn, the car, your ego \u2014 "
+    "and the plastic plant. Me, the one thing that can't walk to a tap: not a drop."
 )
 
 
